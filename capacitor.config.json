@@ -1,0 +1,6 @@
+{
+  "appId": "com.nexora.toolbox",
+  "appName": "NEXORA",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
